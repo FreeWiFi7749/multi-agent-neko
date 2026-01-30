@@ -720,7 +720,9 @@ tmux attach-session -t nekodan
 
 ## 🙏 Credits
 
-Based on [Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa.
+This project is a fork of [multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) by yohey-w, converted to a cat theme.
+
+Originally based on [Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa.
 
 ---
 

@@ -736,7 +736,9 @@ tmux attach-session -t nekodan
 
 ## 🙏 クレジット
 
-[Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa をベースに開発。
+このプロジェクトは [multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) by yohey-w をフォークし、猫テーマに変換したものにゃん。
+
+元々は [Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa をベースに開発。
 
 ---
 
