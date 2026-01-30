@@ -1,12 +1,12 @@
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════════════════════════
-# setup.sh - 互換性のためのラッパースクリプト
+# setup.sh - 互換性のためのラッパースクリプトにゃん
 # ═══════════════════════════════════════════════════════════════════════════════
-# このスクリプトは shutsujin_departure.sh に統合されました。
-# 互換性のため、全ての引数を shutsujin_departure.sh に転送します。
+# このスクリプトは shuppatsu_nyan.sh に統合されたにゃん。
+# 互換性のため、全ての引数を shuppatsu_nyan.sh に転送するにゃん。
 #
-# 推奨: 直接 ./shutsujin_departure.sh を使用してください。
+# 推奨: 直接 ./shuppatsu_nyan.sh を使用してくださいにゃん。
 # ═══════════════════════════════════════════════════════════════════════════════
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-exec "$SCRIPT_DIR/shutsujin_departure.sh" "$@"
+exec "$SCRIPT_DIR/shuppatsu_nyan.sh" "$@"

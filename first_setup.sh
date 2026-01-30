@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================
-# first_setup.sh - multi-agent-shogun 初回セットアップスクリプト
+# first_setup.sh - multi-agent-neko 初回セットアップスクリプトにゃん
 # Ubuntu / WSL / Mac 用環境構築ツール
 # ============================================================
 # 実行方法:
@@ -50,7 +50,7 @@ HAS_ERROR=false
 
 echo ""
 echo "  ╔══════════════════════════════════════════════════════════════╗"
-echo "  ║  🏯 multi-agent-shogun インストーラー                         ║"
+echo "  ║  🐱 multi-agent-neko インストーラーにゃん                     ║"
 echo "  ║     Initial Setup Script for Ubuntu / WSL                    ║"
 echo "  ╚══════════════════════════════════════════════════════════════╝"
 echo ""
@@ -340,13 +340,13 @@ log_step "STEP 6: 設定ファイル確認"
 
 # config/settings.yaml
 if [ ! -f "$SCRIPT_DIR/config/settings.yaml" ]; then
-    log_info "config/settings.yaml を作成中..."
+    log_info "config/settings.yaml を作成中にゃん..."
     cat > "$SCRIPT_DIR/config/settings.yaml" << EOF
-# multi-agent-shogun 設定ファイル
+# multi-agent-neko 設定ファイルにゃん
 
 # 言語設定
-# ja: 日本語（戦国風日本語のみ、併記なし）
-# en: 英語（戦国風日本語 + 英訳併記）
+# ja: 日本語（猫風日本語のみ、併記なし）
+# en: 英語（猫風日本語 + 英訳併記）
 # その他の言語コード（es, zh, ko, fr, de 等）も対応
 language: ja
 
@@ -357,7 +357,7 @@ shell: bash
 
 # スキル設定
 skill:
-  # スキル保存先（スキル名に shogun- プレフィックスを付けて保存）
+  # スキル保存先（スキル名に neko- プレフィックスを付けて保存）
   save_path: "~/.claude/skills/"
 
   # ローカルスキル保存先（このプロジェクト専用）
@@ -368,9 +368,9 @@ logging:
   level: info  # debug | info | warn | error
   path: "$SCRIPT_DIR/logs/"
 EOF
-    log_success "settings.yaml を作成しました"
+    log_success "settings.yaml を作成したにゃん"
 else
-    log_info "config/settings.yaml は既に存在します"
+    log_info "config/settings.yaml は既に存在するにゃん"
 fi
 
 # config/projects.yaml
@@ -393,38 +393,38 @@ fi
 
 # memory/global_context.md（システム全体のコンテキスト）
 if [ ! -f "$SCRIPT_DIR/memory/global_context.md" ]; then
-    log_info "memory/global_context.md を作成中..."
+    log_info "memory/global_context.md を作成中にゃん..."
     cat > "$SCRIPT_DIR/memory/global_context.md" << 'EOF'
-# グローバルコンテキスト
+# グローバルコンテキストにゃん
 最終更新: (未設定)
 
-## システム方針
-- (殿の好み・方針をここに記載)
+## システム方針にゃん
+- (ご主人様の好み・方針をここに記載にゃん)
 
-## プロジェクト横断の決定事項
-- (複数プロジェクトに影響する決定をここに記載)
+## プロジェクト横断の決定事項にゃん
+- (複数プロジェクトに影響する決定をここに記載にゃん)
 
-## 注意事項
-- (全エージェントが知るべき注意点をここに記載)
+## 注意事項にゃん
+- (全エージェントが知るべき注意点をここに記載にゃん)
 EOF
-    log_success "global_context.md を作成しました"
+    log_success "global_context.md を作成したにゃん"
 else
-    log_info "memory/global_context.md は既に存在します"
+    log_info "memory/global_context.md は既に存在するにゃん"
 fi
 
 RESULTS+=("設定ファイル: OK")
 
 # ============================================================
-# STEP 7: 足軽用タスク・レポートファイル初期化
+# STEP 7: こねこ用タスク・レポートファイル初期化
 # ============================================================
-log_step "STEP 7: キューファイル初期化"
+log_step "STEP 7: キューファイル初期化にゃん"
 
-# 足軽用タスクファイル作成
+# こねこ用タスクファイル作成
 for i in {1..8}; do
-    TASK_FILE="$SCRIPT_DIR/queue/tasks/ashigaru${i}.yaml"
+    TASK_FILE="$SCRIPT_DIR/queue/tasks/koneko${i}.yaml"
     if [ ! -f "$TASK_FILE" ]; then
         cat > "$TASK_FILE" << EOF
-# 足軽${i}専用タスクファイル
+# こねこ${i}専用タスクファイルにゃん
 task:
   task_id: null
   parent_cmd: null
@@ -435,14 +435,14 @@ task:
 EOF
     fi
 done
-log_info "足軽タスクファイル (1-8) を確認/作成しました"
+log_info "こねこタスクファイル (1-8) を確認/作成したにゃん"
 
-# 足軽用レポートファイル作成
+# こねこ用レポートファイル作成
 for i in {1..8}; do
-    REPORT_FILE="$SCRIPT_DIR/queue/reports/ashigaru${i}_report.yaml"
+    REPORT_FILE="$SCRIPT_DIR/queue/reports/koneko${i}_report.yaml"
     if [ ! -f "$REPORT_FILE" ]; then
         cat > "$REPORT_FILE" << EOF
-worker_id: ashigaru${i}
+worker_id: koneko${i}
 task_id: null
 timestamp: ""
 status: idle
@@ -450,7 +450,7 @@ result: null
 EOF
     fi
 done
-log_info "足軽レポートファイル (1-8) を確認/作成しました"
+log_info "こねこレポートファイル (1-8) を確認/作成したにゃん"
 
 RESULTS+=("キューファイル: OK")
 
@@ -461,7 +461,7 @@ log_step "STEP 8: 実行権限設定"
 
 SCRIPTS=(
     "setup.sh"
-    "shutsujin_departure.sh"
+    "shuppatsu_nyan.sh"
     "first_setup.sh"
 )
 
@@ -485,26 +485,26 @@ BASHRC_FILE="$HOME/.bashrc"
 # aliasが既に存在するかチェックし、なければ追加
 ALIAS_ADDED=false
 
-# css alias (出陣コマンド)
+# css alias (出動コマンド)
 if [ -f "$BASHRC_FILE" ]; then
-    EXPECTED_CSS="alias css='cd \"$SCRIPT_DIR\" && ./shutsujin_departure.sh'"
+    EXPECTED_CSS="alias css='cd \"$SCRIPT_DIR\" && ./shuppatsu_nyan.sh'"
     if ! grep -q "alias css=" "$BASHRC_FILE" 2>/dev/null; then
         # alias が存在しない → 新規追加
         echo "" >> "$BASHRC_FILE"
-        echo "# multi-agent-shogun aliases (added by first_setup.sh)" >> "$BASHRC_FILE"
+        echo "# multi-agent-neko aliases (added by first_setup.sh)" >> "$BASHRC_FILE"
         echo "$EXPECTED_CSS" >> "$BASHRC_FILE"
-        log_info "alias css を追加しました（出陣コマンド）"
+        log_info "alias css を追加したにゃん（出動コマンド）"
         ALIAS_ADDED=true
     elif ! grep -qF "$EXPECTED_CSS" "$BASHRC_FILE" 2>/dev/null; then
         # alias は存在するがパスが異なる → 更新
         if sed -i "s|alias css=.*|$EXPECTED_CSS|" "$BASHRC_FILE" 2>/dev/null; then
-            log_info "alias css を更新しました（パス変更検出）"
+            log_info "alias css を更新したにゃん（パス変更検出）"
         else
-            log_warn "alias css の更新に失敗しました"
+            log_warn "alias css の更新に失敗したにゃん"
         fi
         ALIAS_ADDED=true
     else
-        log_info "alias css は既に正しく設定されています"
+        log_info "alias css は既に正しく設定されているにゃん"
     fi
 
     # csm alias (ディレクトリ移動)
@@ -512,31 +512,31 @@ if [ -f "$BASHRC_FILE" ]; then
     if ! grep -q "alias csm=" "$BASHRC_FILE" 2>/dev/null; then
         if [ "$ALIAS_ADDED" = false ]; then
             echo "" >> "$BASHRC_FILE"
-            echo "# multi-agent-shogun aliases (added by first_setup.sh)" >> "$BASHRC_FILE"
+            echo "# multi-agent-neko aliases (added by first_setup.sh)" >> "$BASHRC_FILE"
         fi
         echo "$EXPECTED_CSM" >> "$BASHRC_FILE"
-        log_info "alias csm を追加しました（ディレクトリ移動）"
+        log_info "alias csm を追加したにゃん（ディレクトリ移動）"
         ALIAS_ADDED=true
     elif ! grep -qF "$EXPECTED_CSM" "$BASHRC_FILE" 2>/dev/null; then
         if sed -i "s|alias csm=.*|$EXPECTED_CSM|" "$BASHRC_FILE" 2>/dev/null; then
-            log_info "alias csm を更新しました（パス変更検出）"
+            log_info "alias csm を更新したにゃん（パス変更検出）"
         else
-            log_warn "alias csm の更新に失敗しました"
+            log_warn "alias csm の更新に失敗したにゃん"
         fi
         ALIAS_ADDED=true
     else
-        log_info "alias csm は既に正しく設定されています"
+        log_info "alias csm は既に正しく設定されているにゃん"
     fi
 else
-    log_warn "$BASHRC_FILE が見つかりません"
+    log_warn "$BASHRC_FILE が見つかりませんにゃん"
 fi
 
 if [ "$ALIAS_ADDED" = true ]; then
-    log_success "alias設定を追加しました"
-    log_warn "alias を反映するには、以下のいずれかを実行してください："
+    log_success "alias設定を追加したにゃん"
+    log_warn "alias を反映するには、以下のいずれかを実行してくださいにゃん："
     log_info "  1. source ~/.bashrc"
     log_info "  2. PowerShell で 'wsl --shutdown' してからターミナルを開き直す"
-    log_info "  ※ ウィンドウを閉じるだけでは WSL が終了しないため反映されません"
+    log_info "  ※ ウィンドウを閉じるだけでは WSL が終了しないため反映されないにゃん"
 fi
 
 RESULTS+=("alias設定: OK")
@@ -549,22 +549,22 @@ log_step "STEP 10: Memory MCP セットアップ"
 if command -v claude &> /dev/null; then
     # Memory MCP が既に設定済みか確認
     if claude mcp list 2>/dev/null | grep -q "memory"; then
-        log_info "Memory MCP は既に設定済みです"
+        log_info "Memory MCP は既に設定済みにゃん"
         RESULTS+=("Memory MCP: OK (設定済み)")
     else
-        log_info "Memory MCP を設定中..."
+        log_info "Memory MCP を設定中にゃん..."
         if claude mcp add memory \
-            -e MEMORY_FILE_PATH="$SCRIPT_DIR/memory/shogun_memory.jsonl" \
+            -e MEMORY_FILE_PATH="$SCRIPT_DIR/memory/neko_memory.jsonl" \
             -- npx -y @modelcontextprotocol/server-memory 2>/dev/null; then
-            log_success "Memory MCP 設定完了"
+            log_success "Memory MCP 設定完了にゃん"
             RESULTS+=("Memory MCP: 設定完了")
         else
-            log_warn "Memory MCP の設定に失敗しました（手動で設定可能）"
+            log_warn "Memory MCP の設定に失敗したにゃん（手動で設定可能）"
             RESULTS+=("Memory MCP: 設定失敗 (手動設定可能)")
         fi
     fi
 else
-    log_warn "claude コマンドが見つからないため Memory MCP 設定をスキップ"
+    log_warn "claude コマンドが見つからないため Memory MCP 設定をスキップにゃん"
     RESULTS+=("Memory MCP: スキップ (claude未インストール)")
 fi
 
@@ -591,37 +591,37 @@ echo ""
 
 if [ "$HAS_ERROR" = true ]; then
     echo "  ╔══════════════════════════════════════════════════════════════╗"
-    echo "  ║  ⚠️  一部の依存関係が不足しています                           ║"
+    echo "  ║  ⚠️  一部の依存関係が不足しているにゃん                       ║"
     echo "  ╚══════════════════════════════════════════════════════════════╝"
     echo ""
-    echo "  上記の警告を確認し、不足しているものをインストールしてください。"
-    echo "  すべての依存関係が揃ったら、再度このスクリプトを実行して確認できます。"
+    echo "  上記の警告を確認し、不足しているものをインストールしてくださいにゃん。"
+    echo "  すべての依存関係が揃ったら、再度このスクリプトを実行して確認できるにゃん。"
 else
     echo "  ╔══════════════════════════════════════════════════════════════╗"
-    echo "  ║  ✅ セットアップ完了！準備万端でござる！                      ║"
+    echo "  ║  ✅ セットアップ完了！準備万端にゃん！                        ║"
     echo "  ╚══════════════════════════════════════════════════════════════╝"
 fi
 
 echo ""
 echo "  ┌──────────────────────────────────────────────────────────────┐"
-echo "  │  📜 次のステップ                                             │"
+echo "  │  📜 次のステップにゃん                                        │"
 echo "  └──────────────────────────────────────────────────────────────┘"
 echo ""
-echo "  出陣（全エージェント起動）:"
-echo "     ./shutsujin_departure.sh"
+echo "  出動（全エージェント起動）にゃん:"
+echo "     ./shuppatsu_nyan.sh"
 echo ""
-echo "  オプション:"
-echo "     ./shutsujin_departure.sh -s            # セットアップのみ（Claude手動起動）"
-echo "     ./shutsujin_departure.sh -t            # Windows Terminalタブ展開"
-echo "     ./shutsujin_departure.sh -shell bash   # bash用プロンプトで起動"
-echo "     ./shutsujin_departure.sh -shell zsh    # zsh用プロンプトで起動"
+echo "  オプションにゃん:"
+echo "     ./shuppatsu_nyan.sh -s            # セットアップのみ（Claude手動起動）"
+echo "     ./shuppatsu_nyan.sh -t            # Windows Terminalタブ展開"
+echo "     ./shuppatsu_nyan.sh -shell bash   # bash用プロンプトで起動"
+echo "     ./shuppatsu_nyan.sh -shell zsh    # zsh用プロンプトで起動"
 echo ""
-echo "  ※ シェル設定は config/settings.yaml の shell: でも変更可能です"
+echo "  ※ シェル設定は config/settings.yaml の shell: でも変更可能にゃん"
 echo ""
-echo "  詳細は README.md を参照してください。"
+echo "  詳細は README.md を参照してくださいにゃん。"
 echo ""
 echo "  ════════════════════════════════════════════════════════════════"
-echo "   天下布武！ (Tenka Fubu!)"
+echo "   ニャンコパワー！ (Nyanko Power!)"
 echo "  ════════════════════════════════════════════════════════════════"
 echo ""
 

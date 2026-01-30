@@ -1,10 +1,10 @@
-# multi-agent-shogun
+# multi-agent-neko
 
 <div align="center">
 
 **Multi-Agent Orchestration System for Claude Code**
 
-*One command. Eight AI agents working in parallel.*
+*One command. Eight AI cats working in parallel. Nyan!*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Claude Code](https://img.shields.io/badge/Claude-Code-blueviolet)](https://claude.ai)
@@ -18,7 +18,7 @@
 
 ## What is this?
 
-**multi-agent-shogun** is a system that runs multiple Claude Code instances simultaneously, organized like a feudal Japanese army.
+**multi-agent-neko** is a system that runs multiple Claude Code instances simultaneously, organized like a cat hierarchy.
 
 **Why use this?**
 - Give one command, get 8 AI workers executing in parallel
@@ -27,21 +27,21 @@
 - Real-time progress tracking via dashboard
 
 ```
-        You (The Lord)
+        You (ご主人様)
              │
              ▼ Give orders
       ┌─────────────┐
-      │   SHOGUN    │  ← Receives your command, delegates immediately
+      │  BOSUNEKO   │  ← Receives your command, delegates immediately
       └──────┬──────┘
              │ YAML files + tmux
       ┌──────▼──────┐
-      │    KARO     │  ← Distributes tasks to workers
+      │ BANTOUNEKO  │  ← Distributes tasks to workers
       └──────┬──────┘
              │
     ┌─┬─┬─┬─┴─┬─┬─┬─┐
-    │1│2│3│4│5│6│7│8│  ← 8 workers execute in parallel
+    │1│2│3│4│5│6│7│8│  ← 8 kittens execute in parallel
     └─┴─┴─┴─┴─┴─┴─┴─┘
-        ASHIGARU
+        KONEKO
 ```
 
 ---
@@ -61,9 +61,9 @@
 
 📥 **Download this repository**
 
-[Download ZIP](https://github.com/yohey-w/multi-agent-shogun/archive/refs/heads/main.zip) and extract to `C:\tools\multi-agent-shogun`
+[Download ZIP](https://github.com/FreeWiFi7749/multi-agent-neko/archive/refs/heads/main.zip) and extract to `C:\tools\multi-agent-neko`
 
-*Or use git:* `git clone https://github.com/yohey-w/multi-agent-shogun.git C:\tools\multi-agent-shogun`
+*Or use git:* `git clone https://github.com/FreeWiFi7749/multi-agent-neko.git C:\tools\multi-agent-neko`
 
 </td>
 </tr>
@@ -92,7 +92,7 @@ Right-click and select **"Run as administrator"** (required if WSL2 is not yet i
 🐧 **Open Ubuntu and run** (first time only)
 
 ```bash
-cd /mnt/c/tools/multi-agent-shogun
+cd /mnt/c/tools/multi-agent-neko
 ./first_setup.sh
 ```
 
@@ -106,10 +106,10 @@ cd /mnt/c/tools/multi-agent-shogun
 </td>
 <td>
 
-✅ **Deploy!**
+✅ **Deploy! Nyan!**
 
 ```bash
-./shutsujin_departure.sh
+./shuppatsu_nyan.sh
 ```
 
 </td>
@@ -121,8 +121,8 @@ cd /mnt/c/tools/multi-agent-shogun
 Open **Ubuntu terminal** (WSL) and run:
 
 ```bash
-cd /mnt/c/tools/multi-agent-shogun
-./shutsujin_departure.sh
+cd /mnt/c/tools/multi-agent-neko
+./shuppatsu_nyan.sh
 ```
 
 ---
@@ -134,8 +134,8 @@ cd /mnt/c/tools/multi-agent-shogun
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yohey-w/multi-agent-shogun.git ~/multi-agent-shogun
-cd ~/multi-agent-shogun
+git clone https://github.com/FreeWiFi7749/multi-agent-neko.git ~/multi-agent-neko
+cd ~/multi-agent-neko
 
 # 2. Make scripts executable
 chmod +x *.sh
@@ -147,8 +147,8 @@ chmod +x *.sh
 ### Daily Startup
 
 ```bash
-cd ~/multi-agent-shogun
-./shutsujin_departure.sh
+cd ~/multi-agent-neko
+./shuppatsu_nyan.sh
 ```
 
 </details>
@@ -187,15 +187,16 @@ Then restart your computer and run `install.bat` again.
 |--------|---------|-------------|
 | `install.bat` | Windows: WSL2 + Ubuntu setup | First time only |
 | `first_setup.sh` | Installs tmux, Node.js, Claude Code CLI + configures Memory MCP | First time only |
-| `shutsujin_departure.sh` | Creates tmux sessions + starts Claude Code + loads instructions | Every day |
+| `shuppatsu_nyan.sh` | Creates tmux sessions + starts Claude Code + loads instructions | Every day |
 
 ### What `install.bat` does automatically:
+
 - ✅ Checks if WSL2 is installed (auto-install if missing)
 - ✅ Checks if Ubuntu is installed (auto-install if missing)
 - ✅ Guides you to the next steps (`first_setup.sh`)
 
-### What `shutsujin_departure.sh` does:
-- ✅ Creates tmux sessions (shogun + multiagent)
+### What `shuppatsu_nyan.sh` does:
+- ✅ Creates tmux sessions (bosuneko + nekodan)
 - ✅ Launches Claude Code on all agents
 - ✅ Automatically loads instruction files for each agent
 - ✅ Resets queue files for a fresh start
@@ -229,42 +230,42 @@ After running either option, **AI agents** will start automatically:
 
 | Agent | Role | Quantity |
 |-------|------|----------|
-| 🏯 Shogun | Commander - receives your orders | 1 |
-| 📋 Karo | Manager - distributes tasks | 1 |
-| ⚔️ Ashigaru | Workers - execute tasks in parallel | 8 |
+| 🐱 Bosuneko | Boss Cat - receives your orders | 1 |
+| 🐈 Bantouneko | Manager Cat - distributes tasks | 1 |
+| 🐾 Koneko | Kittens - execute tasks in parallel | 8 |
 
 You'll see tmux sessions created:
-- `shogun` - Connect here to give commands
-- `multiagent` - Workers running in background
+- `bosuneko` - Connect here to give commands
+- `nekodan` - Workers running in background
 
 ---
 
 ## 📖 Basic Usage
 
-### Step 1: Connect to Shogun
+### Step 1: Connect to Bosuneko
 
-After running `shutsujin_departure.sh`, all agents automatically load their instructions and are ready to work.
+After running `shuppatsu_nyan.sh`, all agents automatically load their instructions and are ready to work.
 
-Open a new terminal and connect to the Shogun:
+Open a new terminal and connect to the Bosuneko:
 
 ```bash
-tmux attach-session -t shogun
+tmux attach-session -t bosuneko
 ```
 
 ### Step 2: Give Your First Order
 
-The Shogun is already initialized! Just give your command:
+The Bosuneko is already initialized! Just give your command:
 
-```
+```text
 Investigate the top 5 JavaScript frameworks and create a comparison table.
 ```
 
-The Shogun will:
+The Bosuneko will:
 1. Write the task to a YAML file
-2. Notify the Karo (manager)
+2. Notify the Bantouneko (manager)
 3. Return control to you immediately (you don't have to wait!)
 
-Meanwhile, the Karo distributes the work to Ashigaru workers who execute in parallel.
+Meanwhile, the Bantouneko distributes the work to Koneko workers who execute in parallel.
 
 ### Step 3: Check Progress
 
@@ -274,9 +275,9 @@ Open `dashboard.md` in your editor to see real-time status:
 ## In Progress
 | Worker | Task | Status |
 |--------|------|--------|
-| Ashigaru 1 | React research | Running |
-| Ashigaru 2 | Vue research | Running |
-| Ashigaru 3 | Angular research | Done |
+| Koneko 1 | React research | Running |
+| Koneko 2 | Vue research | Running |
+| Koneko 3 | Angular research | Done |
 ```
 
 ---
@@ -289,20 +290,20 @@ One command can spawn up to 8 parallel tasks:
 
 ```
 You: "Research 5 MCP servers"
-→ 5 Ashigaru start researching simultaneously
+→ 5 Koneko start researching simultaneously
 → Results ready in minutes, not hours
 ```
 
 ### 🔄 2. Non-Blocking Workflow
 
-The Shogun delegates immediately and returns control to you:
+The Bosuneko delegates immediately and returns control to you:
 
-```
-You: Give order → Shogun: Delegates → You: Can give next order immediately
-                                           ↓
-                         Workers: Execute in background
-                                           ↓
-                         Dashboard: Shows results
+```text
+You: Give order → Bosuneko: Delegates → You: Can give next order immediately
+                                              ↓
+                            Workers: Execute in background
+                                              ↓
+                            Dashboard: Shows results
 ```
 
 You never have to wait for long tasks to complete.
@@ -333,7 +334,7 @@ VSCode's Claude Code extension lets you paste screenshots to explain issues. Thi
 screenshot:
   path: "/mnt/c/Users/YourName/Pictures/Screenshots"
 
-# Then just tell the Shogun:
+# Then just tell the Bosuneko:
 You: "Check the latest screenshot"
 You: "Look at the last 2 screenshots"
 → AI reads and analyzes your screenshots instantly
@@ -350,11 +351,11 @@ Perfect for:
 
 | Agent | Model | Thinking | Reason |
 |-------|-------|----------|--------|
-| Shogun | Opus | Disabled | Delegation & dashboard updates don't need deep reasoning |
-| Karo | Default | Enabled | Task distribution requires careful judgment |
-| Ashigaru | Default | Enabled | Actual implementation needs full capabilities |
+| Bosuneko | Opus | Disabled | Delegation & dashboard updates don't need deep reasoning |
+| Bantouneko | Default | Enabled | Task distribution requires careful judgment |
+| Koneko | Default | Enabled | Actual implementation needs full capabilities |
 
-The Shogun uses `MAX_THINKING_TOKENS=0` to disable extended thinking, reducing latency and cost while maintaining Opus-level judgment for high-level decisions.
+The Bosuneko uses `MAX_THINKING_TOKENS=0` to disable extended thinking, reducing latency and cost while maintaining Opus-level judgment for high-level decisions.
 
 ### 📁 Context Management
 
@@ -362,12 +363,12 @@ The system uses a three-layer context structure for efficient knowledge sharing:
 
 | Layer | Location | Purpose |
 |-------|----------|---------|
-| Memory MCP | `memory/shogun_memory.jsonl` | Persistent memory across sessions (preferences, decisions) |
+| Memory MCP | `memory/neko_memory.jsonl` | Persistent memory across sessions (preferences, decisions) |
 | Global | `memory/global_context.md` | System-wide settings, user preferences |
 | Project | `context/{project}.md` | Project-specific knowledge and state |
 
 This design allows:
-- Any Ashigaru to pick up work on any project
+- Any Koneko to pick up work on any project
 - Consistent context across agent switches
 - Clear separation of concerns
 - Knowledge persistence across sessions
@@ -389,7 +390,7 @@ All projects use the same 7-section template:
 This standardized structure ensures:
 - Quick onboarding for any agent
 - Consistent information across all projects
-- Easy handoffs between Ashigaru workers
+- Easy handoffs between Koneko workers
 
 ### 🛠️ Skills
 
@@ -403,11 +404,11 @@ Review and approve them to grow your personal skill library.
 
 ### Why Hierarchical Structure?
 
-The Shogun → Karo → Ashigaru hierarchy exists for:
+The Bosuneko → Bantouneko → Koneko hierarchy exists for:
 
-1. **Immediate Response**: Shogun delegates instantly and returns control to you
-2. **Parallel Execution**: Karo distributes to multiple Ashigaru simultaneously
-3. **Separation of Concerns**: Shogun decides "what", Karo decides "who"
+1. **Immediate Response**: Bosuneko delegates instantly and returns control to you
+2. **Parallel Execution**: Bantouneko distributes to multiple Koneko simultaneously
+3. **Separation of Concerns**: Bosuneko decides "what", Bantouneko decides "who"
 
 ### Why YAML + send-keys?
 
@@ -415,10 +416,10 @@ The Shogun → Karo → Ashigaru hierarchy exists for:
 - **send-keys**: Event-driven wakeups (no polling = no wasted API calls)
 - **No direct calls**: Agents can't interrupt each other or your input
 
-### Why Only Karo Updates Dashboard?
+### Why Only Bantouneko Updates Dashboard?
 
 - **Single responsibility**: One writer = no conflicts
-- **Information hub**: Karo receives all reports, knows the full picture
+- **Information hub**: Bantouneko receives all reports, knows the full picture
 - **Consistency**: All updates go through one quality gate
 
 ### How Skills Work
@@ -431,10 +432,10 @@ Skills (`.claude/commands/`) are **not committed to this repository** by design.
 - No one-size-fits-all solution
 
 **How to create new skills:**
-1. Ashigaru report "skill candidates" when they notice repeatable patterns
+1. Koneko report "skill candidates" when they notice repeatable patterns
 2. Candidates appear in `dashboard.md` under "Skill Candidates"
 3. You review and approve (or reject)
-4. Approved skills are created by Karo
+4. Approved skills are created by Bantouneko
 
 This keeps skills **user-driven** — only what you find useful gets added.
 
@@ -472,7 +473,7 @@ claude mcp add sequential-thinking -- npx -y @modelcontextprotocol/server-sequen
 # 5. Memory - Long-term memory across sessions (Recommended!)
 # ✅ Automatically configured by first_setup.sh
 # To reconfigure manually:
-claude mcp add memory -e MEMORY_FILE_PATH="$PWD/memory/shogun_memory.jsonl" -- npx -y @modelcontextprotocol/server-memory
+claude mcp add memory -e MEMORY_FILE_PATH="$PWD/memory/neko_memory.jsonl" -- npx -y @modelcontextprotocol/server-memory
 ```
 
 ### Verify Installation
@@ -493,13 +494,13 @@ You should see all servers with "Connected" status.
 You: "Research the top 5 AI coding assistants and compare them"
 
 What happens:
-1. Shogun delegates to Karo
-2. Karo assigns:
-   - Ashigaru 1: Research GitHub Copilot
-   - Ashigaru 2: Research Cursor
-   - Ashigaru 3: Research Claude Code
-   - Ashigaru 4: Research Codeium
-   - Ashigaru 5: Research Amazon CodeWhisperer
+1. Bosuneko delegates to Bantouneko
+2. Bantouneko assigns:
+   - Koneko 1: Research GitHub Copilot
+   - Koneko 2: Research Cursor
+   - Koneko 3: Research Claude Code
+   - Koneko 4: Research Codeium
+   - Koneko 5: Research Amazon CodeWhisperer
 3. All 5 research simultaneously
 4. Results compiled in dashboard.md
 ```
@@ -510,10 +511,10 @@ What happens:
 You: "Prepare a PoC for the project in this Notion page: [URL]"
 
 What happens:
-1. Karo fetches Notion content via MCP
-2. Ashigaru 2: Lists items to clarify
-3. Ashigaru 3: Researches technical feasibility
-4. Ashigaru 4: Creates PoC plan document
+1. Bantouneko fetches Notion content via MCP
+2. Koneko 2: Lists items to clarify
+3. Koneko 3: Researches technical feasibility
+4. Koneko 4: Creates PoC plan document
 5. All results in dashboard.md, ready for your meeting
 ```
 
@@ -558,11 +559,11 @@ language: en   # Japanese + English translation
 │                      DAILY STARTUP (Run Every Day)                  │
 ├─────────────────────────────────────────────────────────────────────┤
 │                                                                     │
-│  shutsujin_departure.sh                                             │
+│  shuppatsu_nyan.sh                                                  │
 │      │                                                              │
 │      ├──▶ Create tmux sessions                                      │
-│      │         • "shogun" session (1 pane)                          │
-│      │         • "multiagent" session (9 panes, 3x3 grid)           │
+│      │         • "bosuneko" session (1 pane)                        │
+│      │         • "nekodan" session (9 panes, 3x3 grid)              │
 │      │                                                              │
 │      ├──▶ Reset queue files and dashboard                           │
 │      │                                                              │
@@ -574,23 +575,23 @@ language: en   # Japanese + English translation
 </details>
 
 <details>
-<summary><b>shutsujin_departure.sh Options</b> (Click to expand)</summary>
+<summary><b>shuppatsu_nyan.sh Options</b> (Click to expand)</summary>
 
 ```bash
 # Default: Full startup (tmux sessions + Claude Code launch)
-./shutsujin_departure.sh
+./shuppatsu_nyan.sh
 
 # Session setup only (without launching Claude Code)
-./shutsujin_departure.sh -s
-./shutsujin_departure.sh --setup-only
+./shuppatsu_nyan.sh -s
+./shuppatsu_nyan.sh --setup-only
 
 # Full startup + open Windows Terminal tabs
-./shutsujin_departure.sh -t
-./shutsujin_departure.sh --terminal
+./shuppatsu_nyan.sh -t
+./shuppatsu_nyan.sh --terminal
 
 # Show help
-./shutsujin_departure.sh -h
-./shutsujin_departure.sh --help
+./shuppatsu_nyan.sh -h
+./shuppatsu_nyan.sh --help
 ```
 
 </details>
@@ -600,27 +601,27 @@ language: en   # Japanese + English translation
 
 **Normal Daily Usage:**
 ```bash
-./shutsujin_departure.sh          # Start everything
-tmux attach-session -t shogun     # Connect to give commands
+./shuppatsu_nyan.sh               # Start everything
+tmux attach-session -t bosuneko   # Connect to give commands
 ```
 
 **Debug Mode (manual control):**
 ```bash
-./shutsujin_departure.sh -s       # Create sessions only
+./shuppatsu_nyan.sh -s            # Create sessions only
 
 # Manually start Claude Code on specific agents
-tmux send-keys -t shogun:0 'claude --dangerously-skip-permissions' Enter
-tmux send-keys -t multiagent:0.0 'claude --dangerously-skip-permissions' Enter
+tmux send-keys -t bosuneko:0 'claude --dangerously-skip-permissions' Enter
+tmux send-keys -t nekodan:0.0 'claude --dangerously-skip-permissions' Enter
 ```
 
 **Restart After Crash:**
 ```bash
 # Kill existing sessions
-tmux kill-session -t shogun
-tmux kill-session -t multiagent
+tmux kill-session -t bosuneko
+tmux kill-session -t nekodan
 
 # Start fresh
-./shutsujin_departure.sh
+./shuppatsu_nyan.sh
 ```
 
 </details>
@@ -633,24 +634,24 @@ tmux kill-session -t multiagent
 <summary><b>Click to expand file structure</b></summary>
 
 ```
-multi-agent-shogun/
+multi-agent-neko/
 │
 │  ┌─────────────────── SETUP SCRIPTS ───────────────────┐
 ├── install.bat               # Windows: First-time setup
 ├── first_setup.sh            # Ubuntu/Mac: First-time setup
-├── shutsujin_departure.sh    # Daily startup (auto-loads instructions)
+├── shuppatsu_nyan.sh         # Daily startup (auto-loads instructions)
 │  └────────────────────────────────────────────────────┘
 │
 ├── instructions/             # Agent instruction files
-│   ├── shogun.md             # Commander instructions
-│   ├── karo.md               # Manager instructions
-│   └── ashigaru.md           # Worker instructions
+│   ├── bosuneko.md           # Boss Cat instructions
+│   ├── bantouneko.md         # Manager Cat instructions
+│   └── koneko.md             # Kitten instructions
 │
 ├── config/
 │   └── settings.yaml         # Language and other settings
 │
 ├── queue/                    # Communication files
-│   ├── shogun_to_karo.yaml   # Commands from Shogun to Karo
+│   ├── bosuneko_to_bantouneko.yaml   # Commands from Bosuneko to Bantouneko
 │   ├── tasks/                # Individual worker task files
 │   └── reports/              # Worker reports
 │
@@ -697,7 +698,7 @@ claude --dangerously-skip-permissions --system-prompt "..."
 
 Check the worker's pane:
 ```bash
-tmux attach-session -t multiagent
+tmux attach-session -t nekodan
 # Use Ctrl+B then number to switch panes
 ```
 
@@ -709,18 +710,20 @@ tmux attach-session -t multiagent
 
 | Command | Description |
 |---------|-------------|
-| `tmux attach -t shogun` | Connect to Shogun |
-| `tmux attach -t multiagent` | Connect to workers |
+| `tmux attach -t bosuneko` | Connect to Bosuneko |
+| `tmux attach -t nekodan` | Connect to workers |
 | `Ctrl+B` then `0-8` | Switch between panes |
 | `Ctrl+B` then `d` | Detach (leave running) |
-| `tmux kill-session -t shogun` | Stop Shogun session |
-| `tmux kill-session -t multiagent` | Stop worker sessions |
+| `tmux kill-session -t bosuneko` | Stop Bosuneko session |
+| `tmux kill-session -t nekodan` | Stop worker sessions |
 
 ---
 
 ## 🙏 Credits
 
-Based on [Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa.
+This project is a fork of [multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun) by yohey-w, converted to a cat theme.
+
+Originally based on [Claude-Code-Communication](https://github.com/Akira-Papa/Claude-Code-Communication) by Akira-Papa.
 
 ---
 
@@ -732,6 +735,6 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Command your AI army. Build faster.**
+**Command your AI cat army. Build faster. Nyan!**
 
 </div>

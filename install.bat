@@ -1,11 +1,11 @@
 @echo off
 chcp 65001 >nul 2>&1
-title multi-agent-shogun Installer
+title multi-agent-neko Installer
 
 echo.
 echo   +============================================================+
-echo   ^|  [SHOGUN] multi-agent-shogun - WSL Installer                ^|
-echo   ^|           WSL2 + Ubuntu セットアップ                       ^|
+echo   ^|  [NEKO] multi-agent-neko - WSL Installer                    ^|
+echo   ^|         WSL2 + Ubuntu セットアップにゃん                   ^|
 echo   +============================================================+
 echo.
 
@@ -120,18 +120,18 @@ echo   +============================================================+
 echo.
 echo   +------------------------------------------------------------+
 echo   ^|  [NEXT] Open Ubuntu and follow these steps:               ^|
-echo   ^|         Ubuntu を開いて以下の手順を実行:                   ^|
+echo   ^|         Ubuntu を開いて以下の手順を実行にゃん:             ^|
 echo   +------------------------------------------------------------+
 echo   ^|                                                            ^|
-echo   ^|  First time only / 初回のみ:                               ^|
+echo   ^|  First time only / 初回のみにゃん:                         ^|
 echo   ^|    1. Set username and password when prompted              ^|
 echo   ^|       ユーザー名とパスワードを設定                        ^|
-echo   ^|    2. cd /mnt/c/tools/feature-shogun                      ^|
+echo   ^|    2. cd /mnt/c/tools/multi-agent-neko                    ^|
 echo   ^|    3. ./first_setup.sh                                    ^|
 echo   ^|                                                            ^|
-echo   ^|  Every time you use / 使うたびに:                          ^|
-echo   ^|    cd /mnt/c/tools/feature-shogun                          ^|
-echo   ^|    ./shutsujin_departure.sh                                ^|
+echo   ^|  Every time you use / 使うたびににゃん:                    ^|
+echo   ^|    cd /mnt/c/tools/multi-agent-neko                        ^|
+echo   ^|    ./shuppatsu_nyan.sh                                     ^|
 echo   ^|                                                            ^|
 echo   +------------------------------------------------------------+
 echo.
