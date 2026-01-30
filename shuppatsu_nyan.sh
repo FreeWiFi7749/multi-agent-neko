@@ -53,7 +53,9 @@ generate_prompt() {
         # zsh用: %F{color}%B...%b%f 形式
         echo "(%F{${color}}%B${label}%b%f) %F{green}%B%~%b%f%# "
     else
-        # bash用: \[\033[...m\] 形式
+        # bash用: 実際のエスケープ文字を使用
+        # \001 と \002 は bash の PS1 で非表示文字を囲むために使用
+        # （\[ \] の代わり）
         local color_code
         case "$color" in
             red)     color_code="1;31" ;;
@@ -64,7 +66,11 @@ generate_prompt() {
             cyan)    color_code="1;36" ;;
             *)       color_code="1;37" ;;  # white (default)
         esac
-        echo "(\[\033[${color_code}m\]${label}\[\033[0m\]) \[\033[1;32m\]\w\[\033[0m\]\$ "
+        # 実際のエスケープ文字を生成（\001=非表示開始, \002=非表示終了, \033=ESC）
+        local esc=$'\033'
+        local start=$'\001'
+        local end=$'\002'
+        echo "(${start}${esc}[${color_code}m${end}${label}${start}${esc}[0m${end}) ${start}${esc}[1;32m${end}\w${start}${esc}[0m${end}\$ "
     fi
 }
 
