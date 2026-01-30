@@ -190,6 +190,7 @@ Then restart your computer and run `install.bat` again.
 | `shuppatsu_nyan.sh` | Creates tmux sessions + starts Claude Code + loads instructions | Every day |
 
 ### What `install.bat` does automatically:
+
 - ✅ Checks if WSL2 is installed (auto-install if missing)
 - ✅ Checks if Ubuntu is installed (auto-install if missing)
 - ✅ Guides you to the next steps (`first_setup.sh`)
@@ -255,7 +256,7 @@ tmux attach-session -t bosuneko
 
 The Bosuneko is already initialized! Just give your command:
 
-```
+```text
 Investigate the top 5 JavaScript frameworks and create a comparison table.
 ```
 
@@ -297,7 +298,7 @@ You: "Research 5 MCP servers"
 
 The Bosuneko delegates immediately and returns control to you:
 
-```
+```text
 You: Give order → Bosuneko: Delegates → You: Can give next order immediately
                                               ↓
                             Workers: Execute in background
